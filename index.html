@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kathija's Cafeteria</title>
+    <style> 
+         body{
+            margin: 0%;
+         }
+        .hed-img{
+            background-image: url('cafe.png');
+            width: 100%;
+            height: 600px;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .sub_hed{
+            display: flex;
+            }
+        .sub_hed a:hover{
+            color: white;
+        }
+        header{
+            background-color: #6F4E37;
+            display: flex;
+            justify-content:space-around;
+        }
+        .navebar a{
+             font-size: larger;
+             font-weight: 900;
+             text-decoration: none;
+             color: black;
+             justify-content: center;
+             padding-top: 25px;
+             padding-left: 15px;
+        }
+        p{
+            padding: 10px;
+        } 
+        .tea{
+            width:100%;
+        }
+        .abs{
+            position: relative;
+           top:100px;
+             left: 40px;
+            background-color: antiquewhite;
+            padding: 50px;
+            border-radius: 19px;
+            width: 500px;
+            opacity: 0.7;
+        }
+        .abs_sub{
+            font:italic 900 3rem/1.4 arial,sans-serif;
+        }
+        .button{
+            text-decoration: none;
+            background-color: orangered;
+            color: aliceblue;
+            padding: 7px;
+            width: 100px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .menu{
+            padding-left: 30px;
+            background-color: #f3c7a7;
+            height: 450px;
+            width: 100%;
+        }
+        .menu-hed{
+            padding-left: 80px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .menu-back{
+            padding-left: 30px;
+            background-color: #ffc79f;
+            display: flex; 
+            gap: 40px;
+           padding-top: 30px ;
+           
+        }
+        .sub-menu{
+            background-color:aliceblue;
+            width: 200px;
+            height:200px;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .money{
+            color:orangered;
+        }
+        .tab{
+            padding: 30px 30px 0px;
+            /* padding-right: 30px; */
+            background-color: rgb(228, 198, 187);
+            height: 550px;
+        }
+        table{
+           
+            width: 100%;
+            border-collapse: collapse; 
+        }
+        th,td{
+            padding: 20px;
+            border:1px solid black ;
+           
+        }
+        th{
+            background-color: rgb(219, 126, 93);
+        }
+        TR:hover{
+           background-color: white;
+        }
+        .about a{
+            padding-left: 30px;
+            font:900 3rem ;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .about a{
+            text-decoration: none;
+        }
+        .sub-about{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .cafeteria{
+            padding-left: 40px;
+        }
+        .cafe-img{
+            padding-left: 60px;
+            width: 80%;
+            height: 80%;
+            object-fit: cover;
+        }
+        .good-deeds{
+            background-color: #FFF8DC;
+            padding-left: 50px;
+            width: auto;
+            
+        }
+        .sub-good{
+            padding-left: 60px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            
+        }
+        .sub-deeds{
+            max-width: 800px;
+            background-color:wheat;
+            padding-left: 30px;
+            border: 1px solid black;
+            width:auto;
+            border-radius: 10px;
+          
+        }
+        .info{
+            text-align: center;
+            background-color: #E9EFE3;
+        }
+        footer{
+            display: flex;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>Kathija's Cafe </h1>
+        <nav class="navebar">
+            <div class="sub_hed">
+               <a href="#home">Home</a>
+               <a href="#counter">Counter</a>
+               <a href="#Menu">Menu</a>
+               <a href="#about">About</a>
+               <a href="#INFO">INFO</a>
+            </div>
+        </nav>
+    </header>
+<div class="hed-img" id="home">
+<div class="abs">
+    <h1 class="abs_sub">Coffee , slower then you're used to.</h1>
+    <p>Warm & Welcoming: "Pouring passion, one mug at a time."</p>
+    <a href="#men" class="button">See the menu</a>
+</div>
+</div>  
+<div class="menu" id="counter"><br>
+    <h1 class="menu-hed">On the Counter Today</h1>
+      <div class="menu-back">
+        <div class="sub-menu">
+            <h3>House Blend</h3>
+            <p>Chocolate,caramel and soft nutty finish.</p>
+            <h3 class="money">₹180</h6>
+        </div>
+        <div class="sub-menu">
+            <h3>Seasonal pour over</h3>
+            <p>A bright single-origin coffee selected by our roaster.</p>
+            <h3 class="money">₹240</h6>
+        </div>
+        <div class="sub-menu">
+            <h3>Cold Brew </h3>
+            <p> Slow brewed for eighteen hours with a smooth finish</p>
+            <h3 class="money">₹200</h6>
+        </div>
+    </div>
+</div>
+<div class="tab" id="Menu" ><br>
+    <h1 style="padding-left: 20px;" id="men">Our Menu</h1>
+    <div >
+        <table>
+            <tr>
+                <th>Drink</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Pour over</td>
+                <td>Freshly brewed single origin</td>
+                <td>₹220</td>
+            </tr>
+            <tr>
+              <td>Americano</td>
+              <td>Espresso with hot water</td>
+              <td>₹160</td>
+            </tr>
+            <tr>
+                <td>Cappuccino</td>
+                <td>Espresso, milk and foam</td>
+                <td>₹190</td>
+            </tr>
+            <tr>
+                <td>Cold Brew</td>
+                <td>18-hour slow brewed coffee</td>
+                <td>₹200</td>
+            </tr>
+            <tr>
+                <td>Hot Chocolate</td>
+                <td>Dark chocolate and steamed milk</td>
+                <td>₹180</td>
+            </tr>
+            <tr>
+                <td>Banana Bread</td>
+                <td>Freshly baked every morning</td>
+                <td>₹140</td>
+            </tr>
+        </table>
+    </div>
+</div>
+<div class="cafeteria" id="about"><br>
+    <h1 class="about">A Quiet Place for Good Coffee</h1>
+    <p class=" sub-about">Undertow is a small neighbourhood café built around one simple idea: <b> good coffee doesn't need to be rushed.</b></p>
+    <p class=" sub-about">We roast in small batches twice a week and brew every cup carefully by hand. There is no loud music, no complicated menu and no pressure to leave.</p>
+    <p class=" sub-about">Bring a book, bring a friend, or simply sit by the window and enjoy your coffee.</p>
+    <img src="cafeteria.jpg" alt="cafeteria image" class="cafe-img">
+</div><br>
+<div class="good-deeds" id=INFO><br>
+    <h1 class="sub-good">Good to Know</h1>
+    <div class="sub-deeds">
+        <h3>Do you take reservations for the window seats?</h3>
+        <p>No — window seats are first-come. We open at 7am most days, which is usually quiet enough to grab one.</p>
+    </div><br>
+    <div class="sub-deeds">
+        <h3>Is there Wi-Fi?</h3>
+        <p>Yes, but no password on the wall — ask at the counter. We'd rather you talk to someone first.</p>
+    </div><br>
+    <div class="sub-deeds">
+        <h3>Can I bring my own mug?</h3>
+        <p>Please do. 50 cents off any drink if you bring your own cup.</p>
+    </div><br>
+    <div class="sub-deeds">
+        <h3>Do you sell beans to take home?</h3>
+        <p>Yes — whatever's on the counter that week, by the 250g or 1kg bag.</p>
+    </div><br>
+</div><br>
+<div class="info"><br><br>
+    <h1>Come by sometime.</h1>
+    <p>12 Window Street, Chennai</p>
+    <p>Open Daily · 7:00 AM - 7:00 PM</p>
+    <p>Phone: 98765 43210</p><br><br>
+</div>
+<footer>
+    <h5>Undertow Café</h5>
+    <h5>Built with plain HTML & CSS</h5>
+</footer>
+</body>
+</html>
